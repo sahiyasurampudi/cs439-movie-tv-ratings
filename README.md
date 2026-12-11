@@ -1,6 +1,6 @@
 # CS 439 Final Project
 
-What Factors Influence Movie and TV Show Ratings?
+## What Factors Influence Movie and TV Show Ratings?
 
 Neha Rathan and Sahiya Surampudi
 
